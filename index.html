@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Noura — Bijoux au Maroc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">Atelier Noura</a>
+    <nav class="nav">
+      <a href="#boutique">Boutique</a>
+      <a href="#apropos">À propos</a>
+      <button id="open-cart" class="btn-outline" type="button">
+        Panier (<span id="cart-count">0</span>)
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="tag">Fait main • Livraison Maroc</span>
+      <h1>Colliers & bracelets élégants</h1>
+      <p>Acier inoxydable et pierres naturelles.</p>
+      <a class="btn" href="#boutique">Découvrir</a>
+    </div>
+  </section>
+
+  <main id="boutique" class="container">
+    <div class="toolbar">
+      <h2>Collection</h2>
+      <div class="filters">
+        <button class="filter active" data-cat="all" type="button">Tout</button>
+        <button class="filter" data-cat="collier" type="button">Colliers</button>
+        <button class="filter" data-cat="bracelet" type="button">Bracelets</button>
+      </div>
+    </div>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <section id="apropos" class="container about">
+    <h2>À propos</h2>
+    <p>
+      Créations artisanales pensées pour le quotidien. Paiement à la livraison
+      ou confirmation rapide par message.
+    </p>
+  </section>
+
+  <div id="backdrop" class="backdrop" hidden></div>
+
+  <aside id="drawer" class="drawer" aria-label="Panier">
+    <div class="drawer-head">
+      <h3>Votre panier</h3>
+      <button id="close-cart" class="icon-btn" type="button">✕</button>
+    </div>
+    <ul id="cart-list" class="cart-list"></ul>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="cart-total">0 DH</strong>
+      </div>
+      <input id="client-phone" class="input" type="tel" placeholder="Votre téléphone (ex: 06...)" />
+      <button id="checkout-btn" class="btn full" type="button">Valider la commande</button>
+      <p id="status" class="status"></p>
+    </div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
